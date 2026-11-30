@@ -1,0 +1,30 @@
+Galaxy Rotation Study
+Copyright 2026 Brandon Frank Han-Chween Huang
+https://brandonfhuang.com
+
+Brandon Frank Han-Chween Huang designed and built the interactive study. The
+presenter originated in the Brandon Studio project. This package provides the
+standalone source, frozen evidence, reproducible image preparation and tests.
+
+Original software is available under the Apache License 2.0 in LICENSE.
+Original writing and research results by Brandon Frank Han-Chween Huang are
+available under CC BY 4.0. See licenses/CC-BY-4.0.txt. The working-paper
+exports retain the credit in licenses/NOTICE-dark-matter-research.txt.
+
+SPARC observations: Federico Lelli, Stacy S. McGaugh and James M. Schombert
+(2016), AJ 152, 157, DOI 10.3847/0004-6256/152/6/157. The original velocity
+references are recorded by galaxy in research/sample_selection.csv and the
+SPARC catalog. The original observers retain their rights.
+
+Legacy Surveys / D. Lang (Perimeter Institute)
+https://www.legacysurvey.org/acknowledgment/
+The optical cutouts use the Legacy Surveys DR9 layer. They are licensed under
+CC BY 4.0. Changes include resizing, artifact suppression, contrast adjustment,
+deprojection and conversion to light-weighted particle fields. The exact
+survey cutouts are included in survey/. Position angles are from the THINGS
+disk geometry, de Blok et al. (2008), AJ 136, 2648, DOI
+10.1088/0004-6256/136/6/2648.
+
+Barlow by the Barlow Project Authors and Instrument Serif by the Instrument
+Serif Project Authors are licensed under the SIL Open Font License 1.1.
+See the two font license files under licenses/.

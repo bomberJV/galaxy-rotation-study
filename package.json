@@ -1,0 +1,15 @@
+{
+  "name": "galaxy-rotation-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Explore four observed galaxy light fields and the SPARC rotation-curve study.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Brandon Frank Han-Chween Huang",
+  "engines": { "node": ">=22.2.0" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test",
+    "export:studio": "node scripts/export-studio.mjs"
+  }
+}
