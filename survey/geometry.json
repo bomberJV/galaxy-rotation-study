@@ -1,0 +1,18 @@
+{
+  "DDO154": {
+    "distanceMpc": 4.04,
+    "inclination": 64
+  },
+  "IC2574": {
+    "distanceMpc": 3.91,
+    "inclination": 75
+  },
+  "NGC2403": {
+    "distanceMpc": 3.16,
+    "inclination": 63
+  },
+  "NGC3198": {
+    "distanceMpc": 13.8,
+    "inclination": 73
+  }
+}
