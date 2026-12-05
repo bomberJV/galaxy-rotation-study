@@ -86,7 +86,7 @@ export function createMotion(scope, env=globalThis) {
       if(point && point.radius===next.radius && point.baryonic===next.baryonic && point.observed===next.observed)return;
       point=next;playing=false;progress=finished?1:0;
       const result=$('#orbit-result');
-      if(result)result.innerHTML=`<span>At ${point.radius} kpc from the centre</span><strong>1 lap <i>/</i> ${lapComparison(point).baryonic.toFixed(2)} laps</strong><p>${point.observed.toFixed(1)} km/s measured · ${point.baryonic.toFixed(1)} km/s predicted</p>`;
+      if(result)result.innerHTML=`<span>At ${point.radius} kpc from the center</span><strong>1 lap <i>/</i> ${lapComparison(point).baryonic.toFixed(2)} laps</strong><p>${point.observed.toFixed(1)} km/s measured · ${point.baryonic.toFixed(1)} km/s predicted</p>`;
       paint();controls();schedule();
     },
     setActive(value){active=!!value;if(!active)playing=false;controls();schedule();},
